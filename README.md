@@ -1,2 +1,2 @@
-# Sentiment-Analysis-
-Sentiment Analysis on IMDB Reviews
+# Sentiment-Analysis
+Deep Learning project (Sentiment Analysis on IMDB Reviews using LSTM)
